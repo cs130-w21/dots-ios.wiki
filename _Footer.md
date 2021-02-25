@@ -1,1 +1,1 @@
-> © 2020
+Last edited: @today
