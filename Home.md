@@ -20,3 +20,7 @@ Dots - The Bill Splitter is the perfect tool for users to calculate bill splitti
 - and more...
 
 
+***
+
+
+<img src="https://i.imgur.com/z2DXm82.png" width="900">
