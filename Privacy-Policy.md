@@ -9,6 +9,7 @@ This privacy notice applies to all information collected through our Services (w
 **Please read this privacy notice carefully as it will help you understand what we do with the information that we collect.**
 
 ## TABLE OF CONTENTS
+- [TABLE OF CONTENTS](#table-of-contents)
 - [1. WHAT INFORMATION DO WE COLLECT?](#1-what-information-do-we-collect-)
 - [2. WILL YOUR INFORMATION BE SHARED WITH ANYONE?](#2-will-your-information-be-shared-with-anyone-)
 - [3. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?](#3-is-your-information-transferred-internationally-)
