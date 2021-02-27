@@ -1,5 +1,5 @@
 # Welcome to Dots - The Bill Splitter wiki!
-<img src="https://i.imgur.com/Vq7k8FH.png" width="700">
+<img src="https://i.imgur.com/Vq7k8FH.png" width="800">
 
 Dots - The Bill Splitter is the perfect tool for users to calculate bill splitting when it comes to unequal bill sharing. The App simplifies the complicated calculating process to a simple button click with bill entries entered directly.
 
