@@ -10,16 +10,16 @@ This privacy notice applies to all information collected through our Services (w
 
 ## TABLE OF CONTENTS
 - [TABLE OF CONTENTS](#table-of-contents)
-- [1. WHAT INFORMATION DO WE COLLECT?](#1-what-information-do-we-collect-)
-- [2. WILL YOUR INFORMATION BE SHARED WITH ANYONE?](#2-will-your-information-be-shared-with-anyone-)
-- [3. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?](#3-is-your-information-transferred-internationally-)
-- [4. HOW LONG DO WE KEEP YOUR INFORMATION?](#4-how-long-do-we-keep-your-information-)
-- [5. WHAT ARE YOUR PRIVACY RIGHTS?](#5-what-are-your-privacy-rights-)
+- [1. WHAT INFORMATION DO WE COLLECT?](#1-what-information-do-we-collect)
+- [2. WILL YOUR INFORMATION BE SHARED WITH ANYONE?](#2-will-your-information-be-shared-with-anyone)
+- [3. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?](#3-is-your-information-transferred-internationally)
+- [4. HOW LONG DO WE KEEP YOUR INFORMATION?](#4-how-long-do-we-keep-your-information)
+- [5. WHAT ARE YOUR PRIVACY RIGHTS?](#5-what-are-your-privacy-rights)
 - [6. CONTROLS FOR DO-NOT-TRACK FEATURES](#6-controls-for-do-not-track-features)
-- [7. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](#7-do-california-residents-have-specific-privacy-rights-)
-- [8. DO WE MAKE UPDATES TO THIS NOTICE?](#8-do-we-make-updates-to-this-notice-)
-- [9. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#9-how-can-you-contact-us-about-this-notice-)
-- [10. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](#10-how-can-you-review--update--or-delete-the-data-we-collect-from-you-)
+- [7. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](#7-do-california-residents-have-specific-privacy-rights)
+- [8. DO WE MAKE UPDATES TO THIS NOTICE?](#8-do-we-make-updates-to-this-notice)
+- [9. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#9-how-can-you-contact-us-about-this-notice)
+- [10. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](#10-how-can-you-review--update--or-delete-the-data-we-collect-from-you)
 
 ## 1. WHAT INFORMATION DO WE COLLECT?
 We do not collect any data.
