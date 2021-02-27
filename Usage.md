@@ -1,5 +1,13 @@
 # Usage
 
+- [Usage](#usage)
+  * [Installation](#installation)
+  * [Step by step tutorial](#step-by-step-tutorial)
+    + [Add a bill](#add-a-bill)
+    + [Add entries](#add-entries)
+    + [Calculate balance](#calculate-balance)
+    + [Additional features/views](#additional-features-views)
+
 ## Installation
 
 At this moment, the app is still in test phase, yet to be distributed on the App Store, so only a beta version is available for download at TestFlight! TestFlight link [here](https://testflight.apple.com/join/da8vx6Q1)
