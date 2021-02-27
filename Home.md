@@ -19,6 +19,7 @@ Dots - The Bill Splitter is the perfect tool for users to calculate bill splitti
 - Simplified add and remove process
 - and more...
 
+### [Tutorial Here](https://github.com/cs130-w21/dots-ios/wiki/Usage)
 
 ***
 
