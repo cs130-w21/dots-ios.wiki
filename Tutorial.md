@@ -10,18 +10,19 @@
 
 ## Installation
 
-At this moment, the app is still in test phase, yet to be distributed on the App Store, so only a beta version is available for download at TestFlight! TestFlight link [here](https://testflight.apple.com/join/da8vx6Q1)
 
-**Minimum requirement**
-- iPhone or iPad with iOS 14 or newer
-- Mac with Apple Silicon
+[<img src="https://i.imgur.com/Unvhva7.png" width="200">](https://apps.apple.com/us/app/dots-the-bill-splitter/id1553039795)
 
+**Compatibility**
 
-<img src="https://i.imgur.com/fOTrPr7.png" width="600">
-
-
-
-***
+- iPhone
+> Requires iOS 14.0 or later.
+- iPad
+> Requires iPadOS 14.0 or later.
+- iPod touch
+> Requires iOS 14.0 or later.
+- Mac
+> Requires macOS 11 or later and a Mac with Apple M1 chip.
 
 ## Step by step tutorial
 
