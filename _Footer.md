@@ -1,1 +1,1 @@
-Last edited: @today
+© 2021 Dots - The Bill Splitter
